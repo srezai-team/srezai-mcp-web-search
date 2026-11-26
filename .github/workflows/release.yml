@@ -30,5 +30,3 @@ jobs:
       # подтверждение, из какого коммита он собран.
       - run: npm install -g npm@latest
       - run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
