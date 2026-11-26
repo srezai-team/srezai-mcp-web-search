@@ -52,6 +52,30 @@ native agent tools.
 cmd /c "set SREZAI_API_KEY=srz_live_ваш_ключ && npx -y srezai-mcp"
 ```
 
+## Попробовать без ключа / Try it without a key
+
+`tools/list` на сервере публичный — список инструментов можно получить одной
+командой, без регистрации и API-ключа:
+
+```bash
+curl -s -X POST https://srezai.ru/api/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+```
+
+Ответ — JSON-RPC со списком 12 инструментов (`web_search`, `read_url`,
+`verify_claim`, `answer_search`, `map`, `crawl`, `extract`, `yt_srt` и др.).
+Вызов любого инструмента без ключа вернёт понятную ошибку с просьбой задать
+`SREZAI_API_KEY`.
+
+```bash
+# то же, но короче: сколько инструментов отдаёт сервер
+curl -s -X POST https://srezai.ru/api/mcp \
+  -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | grep -o '"name"' | wc -l
+```
+
 ## Инструменты / Tools
 
 | Инструмент | Что делает |
