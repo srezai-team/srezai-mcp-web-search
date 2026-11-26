@@ -69,12 +69,8 @@ curl -s -X POST https://srezai.ru/api/mcp \
 Вызов любого инструмента без ключа вернёт понятную ошибку с просьбой задать
 `SREZAI_API_KEY`.
 
-```bash
-# то же, но короче: сколько инструментов отдаёт сервер
-curl -s -X POST https://srezai.ru/api/mcp \
-  -H 'Content-Type: application/json' \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | grep -o '"name"' | wc -l
-```
+Заголовок `Accept` обязателен: без него сервер ответит `406 Not Acceptable`
+(транспорт Streamable HTTP требует `application/json` и `text/event-stream`).
 
 ## Инструменты / Tools
 
