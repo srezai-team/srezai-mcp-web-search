@@ -3,11 +3,11 @@
 MCP-сервер [срезAI](https://srezai.ru) — поисковый API для ИИ-агентов: живой
 веб-поиск по Рунету и глобальному вебу, чтение страниц в чистый Markdown, карта
 сайта, извлечение по схеме, проверка утверждений, готовые ответы, многошаговое
-исследование и субтитры YouTube как встроенные инструменты ИИ-агента.
+исследование (в разработке) и субтитры YouTube как встроенные инструменты ИИ-агента.
 
 MCP server for [SrezAI](https://srezai.ru) — a search API for AI agents: live web
 search, page reading into clean Markdown, site map, schema-based extraction,
-claim verification, ready answers, multi-step research and YouTube transcripts as
+claim verification, ready answers, multi-step research (in development) and YouTube transcripts as
 native agent tools.
 
 ## Нужен ли вам этот пакет / Do you need this package
@@ -65,7 +65,7 @@ cmd /c "set SREZAI_API_KEY=srz_live_ваш_ключ && npx -y srezai-mcp"
 | `extract` | Только запрошенные поля по вашей схеме, без текста страницы; до 5 ссылок |
 | `verify_claim` | Вердикт `supported` / `refuted` / `mixed` / `unverified` с дословными цитатами по 2–5 независимым доменам |
 | `answer_search` | Готовый ответ со ссылками: поиск, семантическое ранжирование BGE-reranker-v2-m3, чтение и синтез |
-| `deep_research` | Агентное исследование по многим источникам; идёт долго, поэтому возвращает талон, а ответ забирается по нему |
+| `deep_research` *(в разработке)* | Агентное исследование по многим источникам; идёт долго, поэтому возвращает талон, а ответ забирается по нему |
 | `get_usage` | Баланс, квота, расход по услугам и прайс-лист. Бесплатно, квоту не расходует |
 | `map` | Карта сайта: адреса и разделы из `sitemap` или со стартовой страницы, до 200 адресов за вызов |
 | `crawl` | Карта адресов плюс текст найденных страниц; фильтры по адресу и по тексту |
@@ -113,7 +113,7 @@ returns an error asking you to set `SREZAI_API_KEY`.
 /plugin install srezai-web-access@srezai-mcp
 ```
 
-После установки сервер `srezai` работает как обычный MCP с 14 инструментами.
+После установки сервер `srezai` работает как обычный MCP: **12 инструментов доступны сейчас**, 13-й (`deep_research`) — в разработке.
 Без ключа действует бесплатный режим — 25 запросов в сутки с одного IP. Для
 платных инструментов ключ добавляется вручную:
 
