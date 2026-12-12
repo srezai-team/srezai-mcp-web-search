@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.srezai-team/srezai-web-search",
-  "title": "срезAI — веб-доступ для ИИ-агентов",
-  "description": "Web search, page reading as clean Markdown, structured extraction and claim verification for AI agents, with source citations. REST and MCP, RU and global web.",
-  "version": "1.0.0",
-  "websiteUrl": "https://srezai.ru",
+  "name": "ru.srezai/search",
+  "title": "срезAI — Search API for AI agents",
+  "description": "Web search, page reading and structured extraction for AI agents, with strong RU coverage",
+  "version": "1.1.3",
+  "websiteUrl": "https://srezai.ru/docs/mcp",
   "repository": {
     "url": "https://github.com/srezai-team/srezai-mcp-web-search",
     "source": "github"
