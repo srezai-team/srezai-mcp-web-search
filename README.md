@@ -1,5 +1,7 @@
 # srezai-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-srezai-team-srezai-mcp-web-search-fabb0daa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-srezai-team-srezai-mcp-web-search-fabb0daa)
+
 MCP-сервер [срезAI](https://srezai.ru) — поисковый API для ИИ-агентов: живой
 веб-поиск по Рунету и глобальному вебу, чтение страниц в чистый Markdown, карта
 сайта, извлечение по схеме, проверка утверждений, готовые ответы, многошаговое
